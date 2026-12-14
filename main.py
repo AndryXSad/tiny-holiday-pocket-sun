@@ -5,7 +5,10 @@ Day -- and the celebration should be a small ritual anyone can do today
 with nothing but a coin and a warm hand. The warmth is literal first
 (the coin heats up in your fist), then handed over with a short blessing,
 "Pass the sun on," so the holiday spreads person to person instead of
-ending with one celebrant. One image, one gesture, no filler.
+ending with one celebrant. One image, one gesture, no filler. Revised
+after a local read-through: the blessing stays three words so anyone
+can repeat it without rehearsing, and the coin stays ordinary on
+purpose -- the holiday is the warmth, not the money.
 """
 
 import os
